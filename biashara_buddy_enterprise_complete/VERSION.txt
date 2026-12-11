@@ -1,0 +1,2 @@
+Biashara Buddy Enterprise Infrastructure Edition 2.2
+Based on Enterprise Complete + Stage B infrastructure foundation.

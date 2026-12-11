@@ -1,0 +1,7 @@
+Flask>=3.0,<4.0
+gunicorn>=22.0,<24.0
+openai>=1.40,<3.0
+Flask-Limiter[redis]>=3.8,<5.0
+redis>=5.0,<7.0
+cryptography>=42.0,<47.0
+boto3>=1.34,<2.0
